@@ -1,7 +1,5 @@
 ![opcao2](https://github.com/user-attachments/assets/a4181e07-18dd-4db8-9bfa-ce0a39d2e79a)
 
-<br>
-
 ### :page_facing_up: Informações
 #### Público Alvo
   Nesse aplicativo buscamos como público alvo todos os estudantes que querem aprender algo novo ou estejam com dificuldade em alguma matéria interagir com professores que buscam ter uma renda extra.
