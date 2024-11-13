@@ -2,7 +2,7 @@
 ***
 ## Iago Rosa de Oliveira
 <div align="center">
-    <img loading="lazy" src="https://github.com/Mariah-Gomes/ProjetoCompMovel1/assets/141663285/66d7e656-b9e4-43b7-94fa-931b736df881" width=115><br><sub>Iago Rosa de Oliveira</sub>
+    <img loading="lazy" src="https://github.com/Mariah-Gomes/ProjetoCompMovel1/assets/141663285/66d7e656-b9e4-43b7-94fa-931b736df881" width=200>
 </div>
 <br>
 Tenho 23 anos, estou cursando Ciência da Computação no 5º semestre na FEI e estou em busca de um estágio para adquirir experiência prática. Gosto da área de back-end e também tenho interesse pela área financeira, com foco em investimentos. Já atuei como monitor de Fundamentos de Algoritmos, auxiliando alunos com conceitos iniciais de programação, o que me ajudou a desenvolver habilidades de comunicação. Sou ex-atleta federado de basquete, com participações em competições nacionais e internacionais, e sou um dos fundadores do Diretório Acadêmico de Ciência da Computação na FEI. Trabalho bem em equipe, sou organizado e, no meu tempo livre, gosto de explorar jogos, ouvir música (principalmente rock) e praticar esportes. 
