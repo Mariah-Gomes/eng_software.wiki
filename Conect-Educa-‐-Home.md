@@ -1,4 +1,5 @@
-![Conect Educa](https://github.com/iagorosa28)
+![opcao1](https://github.com/user-attachments/assets/894b8781-1480-417d-bd2a-1ab3385a519f)
+
 > Status do projeto: Em andamento
 
 > Esse projeto nos foi proposto no 5ºSemestre na disciplina de Engenharia de Software
