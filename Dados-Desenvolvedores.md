@@ -17,9 +17,9 @@ Tenho 23 anos, estou cursando Ciência da Computação no 5º semestre na FEI e 
 
 
 <div align="center">
-  <a href="mailto:mariah.gomes06@gmail.com"><img width=5% height=5% loading="lazy" src="https://github.com/Mariah-Gomes/Mariah-Gomes/assets/141663285/e08d1c93-9a39-4f22-9bfd-2235360aee87"></a>
-  <a href="https://www.linkedin.com/in/mariah-santos-gomes/"><img width=5% height=5% loading="lazy" src="https://github.com/Mariah-Gomes/Mariah-Gomes/assets/141663285/0ba88a1c-d84a-427f-bf52-216891aa6eda"></a>
-  <a href="https://github.com/Mariah-Gomes"><img width="5%" height="5%" loading="lazy" src="https://github.com/user-attachments/assets/b621934d-0479-47c6-a919-d41bb6cbc224"></a>
+  <a href="mailto:iagoimportantthings@gmail.com"><img width=5% height=5% loading="lazy" src="https://github.com/Mariah-Gomes/Mariah-Gomes/assets/141663285/e08d1c93-9a39-4f22-9bfd-2235360aee87"></a>
+  <a href="https://www.linkedin.com/in/iago-rosa-de-oliveira/"><img width=5% height=5% loading="lazy" src="https://github.com/Mariah-Gomes/Mariah-Gomes/assets/141663285/0ba88a1c-d84a-427f-bf52-216891aa6eda"></a>
+  <a href="https://github.com/iagorosa28"><img width="5%" height="5%" loading="lazy" src="https://github.com/user-attachments/assets/b621934d-0479-47c6-a919-d41bb6cbc224"></a>
 </div>
 
 
