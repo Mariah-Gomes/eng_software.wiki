@@ -1,13 +1,3 @@
-### :page_facing_up: Informações
-#### Público Alvo
-  Nesse aplicativo buscamos como público alvo todos os estudantes que querem aprender algo novo ou estejam com dificuldade em alguma matéria interagir com professores que buscam ter uma renda extra.
-  
-#### Propósito
-  Facilitar o contato entre professores que queiram dar aulas particulares com alunos que necessitam dessas aulas.
-  
-#### Lucro
-  Pensamos em uma taxa de intermediação da aula. Onde, o négocio recebe uma pequena porcentagem dependendo do valor da aula. Incialmente, pensamos nesssa forma de gerar recursos, futuramente pretendemos adicionar outras formas de receita atráves do aplicativo.
-
 ### :pencil: Processos de Négocios
 1. Processo de cadastro/login de alunos e professores
 2. Processo de busca de professores por alunos 
