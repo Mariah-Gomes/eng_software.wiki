@@ -1,5 +1,3 @@
-
-***
 ## Iago Rosa de Oliveira
 <div align="center">
     <img loading="lazy" src="https://github.com/Mariah-Gomes/ProjetoCompMovel1/assets/141663285/66d7e656-b9e4-43b7-94fa-931b736df881" width=200>
