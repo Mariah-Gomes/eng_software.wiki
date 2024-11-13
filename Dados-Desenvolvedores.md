@@ -9,13 +9,6 @@ Tenho 23 anos, estou cursando Ciência da Computação no 5º semestre na FEI e 
 
 ***
 
-[Perfil Git Hub](https://github.com/iagorosa28)  
-
-[Perfil Linkedin](https://www.linkedin.com/in/iago-rosa-de-oliveira/)  
-
-[Email](mailto:iagoimportantthings@gmail.com)  
-
-
 <div align="center">
   <a href="mailto:iagoimportantthings@gmail.com"><img width=5% height=5% loading="lazy" src="https://github.com/Mariah-Gomes/Mariah-Gomes/assets/141663285/e08d1c93-9a39-4f22-9bfd-2235360aee87"></a>
   <a href="https://www.linkedin.com/in/iago-rosa-de-oliveira/"><img width=5% height=5% loading="lazy" src="https://github.com/Mariah-Gomes/Mariah-Gomes/assets/141663285/0ba88a1c-d84a-427f-bf52-216891aa6eda"></a>
@@ -31,13 +24,6 @@ Tenho 23 anos, estou cursando Ciência da Computação no 5º semestre na FEI e 
 Tenho 20 anos, estou no 5º semestre de Ciências da Computação na FEI e estou em busca de um estágio. Atualmente, sou membro da chapa fundadora do Diretório Acadêmico de Ciências da Computação na FEI e já atuei como monitora de Cálculo 1. Tenho experiência com várias linguagens de programação, incluindo Python, C, Java, Assembly, React, JavaScript, entre outras. Além disso, possuo algumas experiências com banco de dados, como Mongo DB, PostgreSQL e Firebase. Sou proativa e, apesar de ser um pouco tímida, isso não interfere na minha capacidade de comunicação. Trabalho bem em equipe e tenho prazer em ajudar a todos, no meu tempo livre procuro aprender coisas novas e evoluir meus projetos. 
 
 ***
-
-[Perfil Git Hub](https://github.com/Mariah-Gomes)  
-
-[Perfil Linkedin](https://www.linkedin.com/in/mariah-santos-gomes/)  
-
-[Email](mailto:mariah.gomes06@gmail.com)  
-
 
 <div align="center">
   <a href="mailto:mariah.gomes06@gmail.com"><img width=5% height=5% loading="lazy" src="https://github.com/Mariah-Gomes/Mariah-Gomes/assets/141663285/e08d1c93-9a39-4f22-9bfd-2235360aee87"></a>
