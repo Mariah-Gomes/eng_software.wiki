@@ -1,9 +1,8 @@
-## Modelagem de Software
-### Diagrama de Casos de Uso
+## Diagrama de Casos de Uso
 
 ![DiagramaDeCasosDeUso drawio (1)](https://github.com/user-attachments/assets/0555fca5-c332-40fc-8413-645106113ee2)
 
-## :mag: Diagrama de Domínio
+## Diagrama de Domínio
 ```mermaid
 classDiagram
 
