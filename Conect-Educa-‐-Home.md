@@ -1,4 +1,4 @@
-<img width="200px" height="200px" src="https://github.com/user-attachments/assets/894b8781-1480-417d-bd2a-1ab3385a519f">
+<img width="500px" height="200px" src="https://github.com/user-attachments/assets/894b8781-1480-417d-bd2a-1ab3385a519f">
 
 > Status do projeto: Em andamento
 
