@@ -8,7 +8,7 @@
 <div align="center">
     <img loading="lazy" src="https://github.com/Mariah-Gomes/ProjetoCompMovel1/assets/141663285/e6827fd1-d8fe-4740-b6fc-fbbfccd05752" width="200">
 </div>
-<br>
+
 
 ***
 
