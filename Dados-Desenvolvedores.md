@@ -14,7 +14,9 @@ Tenho 20 anos, estou no 5º semestre de Ciências da Computação na FEI e estou
 ***
 
 [Perfil Git Hub](https://github.com/Mariah-Gomes)  
+
 [Perfil Linkedin](https://www.linkedin.com/in/mariah-santos-gomes/)  
+
 [Email](mailto:mariah.gomes06@gmail.com)  
 
 
