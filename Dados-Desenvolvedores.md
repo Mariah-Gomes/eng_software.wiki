@@ -13,9 +13,9 @@ Tenho 20 anos, estou no 5º semestre de Ciências da Computação na FEI e estou
 
 ***
 
-[Perfil Git Hub](https://github.com/Mariah-Gomes)
-[Perfil Linkedin](https://www.linkedin.com/in/mariah-santos-gomes/)
-[Email](mailto:mariah.gomes06@gmail.com)
+[Perfil Git Hub](https://github.com/Mariah-Gomes)  
+[Perfil Linkedin](https://www.linkedin.com/in/mariah-santos-gomes/)  
+[Email](mailto:mariah.gomes06@gmail.com)  
 
 
 | [<img loading="lazy" src="https://github.com/Mariah-Gomes/ProjetoCompMovel1/assets/141663285/66d7e656-b9e4-43b7-94fa-931b736df881" width=115><br><sub>Iago Rosa de Oliveira</sub>](https://github.com/iagorosa28) |
