@@ -10,6 +10,8 @@
 #### Lucro
   Pensamos em uma taxa de intermediação da aula. Onde, o négocio recebe uma pequena porcentagem dependendo do valor da aula. Incialmente, pensamos nesssa forma de gerar recursos, futuramente pretendemos adicionar outras formas de receita atráves do aplicativo.
 
+<br>
+
 > Status do projeto: Em andamento
 
 > Esse projeto nos foi proposto no 5ºSemestre na disciplina de Engenharia de Software
