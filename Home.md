@@ -1,6 +1,6 @@
 ![opcao2](https://github.com/user-attachments/assets/a4181e07-18dd-4db8-9bfa-ce0a39d2e79a)
 
-## :page_facing_up: Informações
+<h2> :page_facing_up: Informações <h2/>
 
 ### Boas-vindas
 Seja bem-vindo ao **Conect Educa**! Este aplicativo foi pensado especialmente para estudantes e professores, criando uma ponte que facilita o aprendizado e amplia as possibilidades de geração de renda. Quer você esteja buscando ajuda em uma matéria específica ou desejando compartilhar seu conhecimento como professor, nosso objetivo é tornar a experiência de ensino e aprendizado acessível e enriquecedora para todos.
