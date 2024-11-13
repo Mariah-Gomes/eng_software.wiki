@@ -1,4 +1,3 @@
-# Conect Educa
 
 > Status do projeto: Em andamento
 
