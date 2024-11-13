@@ -14,10 +14,7 @@ O **Conect Educa** foi projetado para atender principalmente:
 Nosso propósito é simples: facilitar e melhorar o contato entre alunos e professores para que o aprendizado se torne mais acessível. Queremos ajudar professores a maximizar seu potencial de ensino e alunos a desenvolverem suas habilidades e conhecimentos com a orientação certa. Nossa plataforma conecta, de forma segura e prática, professores dispostos a ensinar e estudantes que desejam aprender.
 
 #### Lucro
-Para garantir a sustentabilidade do **Conect Educa**, implementamos uma taxa de intermediação. Esse modelo de receita consiste em uma pequena porcentagem sobre o valor de cada aula realizada por meio do aplicativo. Inicialmente, essa será nossa principal fonte de receita, mas estamos planejando diversificar as formas de monetização no futuro. Algumas ideias incluem:
-- **Assinaturas Premium:** Pacotes com benefícios adicionais para professores e alunos.
-- **Parcerias com Instituições de Ensino:** Cursos e eventos exclusivos oferecidos diretamente pelo aplicativo.
-- **Publicidade Personalizada:** Anúncios relevantes para o público do app, sempre de forma sutil e respeitosa.
+Para garantir a sustentabilidade do **Conect Educa**, implementamos uma taxa de intermediação. Esse modelo de receita consiste em uma pequena porcentagem sobre o valor de cada aula realizada por meio do aplicativo. Inicialmente, essa será nossa principal fonte de receita, mas estamos planejando diversificar as formas de monetização no futuro.
 
 Agradecemos por fazer parte do **Conect Educa** e contribuir para o desenvolvimento de uma educação mais acessível e personalizada!
 
