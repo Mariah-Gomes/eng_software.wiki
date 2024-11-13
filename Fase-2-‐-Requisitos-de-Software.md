@@ -1,15 +1,14 @@
-## Requisitos de Software
-### :chart_with_upwards_trend: Modelo De Software Escolhido
+## Modelo De Software Escolhido
 
 Escolhemos o modelo ágil de processo o Kanban, porque, já aplicamos o Kanban na nossa rotina diária e acreditamos que conseguiremos reproduzir com facilidade em nosso projeto.
 
-### :bust_in_silhouette: Quem São Os Stakeholders?
+## Quem São Os Stakeholders?
 
 Os stakeholders do nosso projeto, serão professores e alunos.
 
-### :pushpin: Requisitos Funcionais E Não Funcionais
+## Requisitos Funcionais E Não Funcionais
 
-#### Requisitos Funcionais
+### Requisitos Funcionais
 
 **RF01** - O sistema deve registrar as informações do professor. Como, nome, endereço, disciplina ou disciplinas que quer ensinar, contato, dados bancários e CPF.
 
@@ -27,7 +26,7 @@ Os stakeholders do nosso projeto, serão professores e alunos.
 
 **RF08** - O sistema após o pagamento deve oferecer um serviço de avaliação.
 
-#### Requisitos Não Funcionais
+### Requisitos Não Funcionais
 
 **RNF01** - O formato da foto oferecida tanto pelo professor como pelo aluno deve ser em formato JPG
 
@@ -43,7 +42,7 @@ Os stakeholders do nosso projeto, serão professores e alunos.
 
 **RNF07** - O sistema na parte de deploy será desenvolvido com Heroku ou Render.com
 
-### :exclamation: Regras De Negócio
+## Regras De Negócio
 
 **RN01** - O sistema deverá verificar e autenticar os dados dos usuários
 
@@ -51,11 +50,11 @@ Os stakeholders do nosso projeto, serão professores e alunos.
 
 **RN03** - O sistema deve prestar auxílio no momento do pagamento
 
-### :iphone: Protótipos De Telas
+## Protótipos De Telas
 
 [![image](https://github.com/user-attachments/assets/820e441f-f99b-4dea-b450-66e23ee041da)](https://miro.com/welcomeonboard/TVdBOVdjRFl5a0twMTl3MTJHUlhKYXdOelh1dURmeTF5ZVg3S0NtTkZxOG1OaExITTU5MWlxNzRrdDZzZHdYMnwzMDc0NDU3MzY0OTIyNzIyOTU5fDI=?share_link_id=255407610464)
 
-### :books: Histórias de Usuário
+## Histórias de Usuário
 
 **HU01** - Como professor, quero cadastrar uma conta no app para que eu possa utilizá-lo para oferecer aulas.
 
