@@ -9,11 +9,11 @@ Tenho 23 anos, estou cursando Ciência da Computação no 5º semestre na FEI e 
 
 ***
 
-[Perfil Git Hub](https://github.com/Mariah-Gomes)  
+[Perfil Git Hub](https://github.com/iagorosa28)  
 
-[Perfil Linkedin](https://www.linkedin.com/in/mariah-santos-gomes/)  
+[Perfil Linkedin](www.linkedin.com/in/iago-rosa-de-oliveira)  
 
-[Email](mailto:mariah.gomes06@gmail.com)  
+[Email](mailto:iagoimportantthings@gmail.com)  
 
 
 <div align="center">
