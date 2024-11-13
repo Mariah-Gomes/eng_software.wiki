@@ -10,7 +10,9 @@
 </div>
 <br>
 Tenho 20 anos, estou no 5º semestre de Ciências da Computação na FEI e estou em busca de um estágio. Atualmente, sou membro da chapa fundadora do Diretório Acadêmico de Ciências da Computação na FEI e já atuei como monitora de Cálculo 1. Tenho experiência com várias linguagens de programação, incluindo Python, C, Java, Assembly, React, JavaScript, entre outras. Além disso, possuo algumas experiências com banco de dados, como Mongo DB, PostgreSQL e Firebase. Sou proativa e, apesar de ser um pouco tímida, isso não interfere na minha capacidade de comunicação. Trabalho bem em equipe e tenho prazer em ajudar a todos, no meu tempo livre procuro aprender coisas novas e evoluir meus projetos
-<br>
+
+
+
 [Perfil Git Hub](https://github.com/Mariah-Gomes)
 
 
