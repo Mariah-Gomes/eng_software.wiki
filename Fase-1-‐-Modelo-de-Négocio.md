@@ -1,4 +1,3 @@
-## Modelo de Négocio
 ### :page_facing_up: Informações
 #### Público Alvo
   Nesse aplicativo buscamos como público alvo todos os estudantes que querem aprender algo novo ou estejam com dificuldade em alguma matéria interagir com professores que buscam ter uma renda extra.
