@@ -11,7 +11,7 @@ Tenho 23 anos, estou cursando Ciência da Computação no 5º semestre na FEI e 
 
 [Perfil Git Hub](https://github.com/iagorosa28)  
 
-[Perfil Linkedin](www.linkedin.com/in/iago-rosa-de-oliveira)  
+[Perfil Linkedin](https://www.linkedin.com/in/iago-rosa-de-oliveira/)  
 
 [Email](mailto:iagoimportantthings@gmail.com)  
 
